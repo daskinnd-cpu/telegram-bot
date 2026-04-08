@@ -1,0 +1,9 @@
+# Локальная проверка образа перед заливкой на сервер
+services:
+  bot:
+    build: .
+    container_name: belokovs_nail_booking_bot
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
